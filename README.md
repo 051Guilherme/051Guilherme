@@ -7,13 +7,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=800&color=EF4444&center=true&vCenter=true&width=620&lines=Estagi%C3%A1rio+de+Inova%C3%A7%C3%A3o+em+Dados+%40+Sirtec;Desenvolvimento+de+Sistemas+%40+SENAC+RS;Do+Ex%C3%A9rcito+e+da+ind%C3%BAstria+para+a+tecnologia;RPA+%E2%80%A2+BI+%E2%80%A2+Dados+%E2%80%A2+IA" alt="Typing SVG" />
 </a>
 
-<br/>
-
-<a href="https://www.linkedin.com/in/051guilherme/"><img src="https://img.shields.io/badge/LinkedIn-7F1D1D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:guilherme.pereirasci@gmail.com"><img src="https://img.shields.io/badge/Gmail-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<a href="https://github.com/051Guigao"><img src="https://img.shields.io/badge/GitHub_de_aulas-450A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de aulas"/></a>
-<img src="https://komarev.com/ghpvc/?username=051Guilherme&label=visitas&color=DC2626&style=for-the-badge" alt="Visitas"/>
-
 </div>
 
 <br/>
@@ -97,6 +90,11 @@ Agora direciono essa bagagem para a tecnologia, unindo **visão analítica** e *
 
 <a href="https://www.linkedin.com/in/051guilherme/"><img src="https://img.shields.io/badge/LinkedIn-051guilherme-7F1D1D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:guilherme.pereirasci@gmail.com"><img src="https://img.shields.io/badge/E--mail-guilherme.pereirasci-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<a href="https://github.com/051Guigao"><img src="https://img.shields.io/badge/GitHub_de_aulas-051Guigao-450A0A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de aulas"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=051Guilherme&label=visitas&color=DC2626&style=for-the-badge" alt="Visitas"/>
 
 </div>
 
